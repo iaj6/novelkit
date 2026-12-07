@@ -36,10 +36,10 @@ def main() -> int:
     )
     parser.add_argument(
         "--model",
-        default=os.getenv("OPENAI_IMAGE_MODEL", "gpt-image-1.5"),
+        default=os.getenv("OPENAI_IMAGE_MODEL", "gpt-image-2.6-sunburst"),
         help=(
-            "Image model to use (default: gpt-image-1.5). "
-            "Other valid options: gpt-image-1, gpt-image-1-mini, gpt-image-2."
+            "Image model to use (default: gpt-image-2.6-sunburst). "
+            "Other valid option: gpt-image-2.6-flare."
         ),
     )
     parser.add_argument(
