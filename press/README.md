@@ -108,7 +108,7 @@ List voices: `press/list_elevenlabs_voices.sh` writes `build/elevenlabs/voices.t
 
 Two-stage pipeline:
 1. **Synthesis** — `synthesize_cover_brief.py` reads canon (`brief.md`, `canon/{pitch,world,characters,themes,continuity}.md`) and passes it through Claude (default `claude-sonnet-4-6`; override via `ANTHROPIC_COVER_MODEL`). Claude returns a focused ~200-word visual brief: genre, era, register, subject, composition, palette, and what to avoid for THIS book.
-2. **Generation** — the brief is passed to OpenAI's image API (default `gpt-image-1.5`; override via `OPENAI_IMAGE_MODEL`).
+2. **Generation** — the brief is passed to OpenAI's image API (default `gpt-image-2.6-sunburst`; override via `OPENAI_IMAGE_MODEL`).
 
 ```bash
 press/generate_cover.sh <book>                    # full pipeline (default)

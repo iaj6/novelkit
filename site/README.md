@@ -107,4 +107,4 @@ The current scaffold uses inline SVG (the lantern in the hero, the ornament betw
 - **Book covers** — generated per book via `press/generate_cover.sh <slug>`
 - **Decorative spot elements** — optional; the inline lantern SVG works for now
 
-Cover generation is already wired up via the press: `press/synthesize_cover_brief.py` (Claude) → `press/generate_image.py` (OpenAI gpt-image-1.5). After running it, re-run `npm run sync` and the new covers appear.
+Cover generation is already wired up via the press: `press/synthesize_cover_brief.py` (Claude) → `press/generate_image.py` (OpenAI gpt-image-2.6-sunburst). After running it, re-run `npm run sync` and the new covers appear.
