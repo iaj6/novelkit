@@ -91,7 +91,7 @@ cd ../press
 ./concat_chapters.sh my-book              # → library/my-book/manuscript.md
 ./build_book.sh my-book                   # → HTML / EPUB / PDF
 ./generate_cover.sh my-book               # → cover.png (Claude synthesizes the brief,
-                                          #   gpt-image-1.5 paints it)
+                                          #   gpt-image-2.6-sunburst paints it)
 ./build_audiobook_openai.sh my-book       # → MP3s (optional, costs OpenAI TTS spend)
 
 # 5. Mark it as public, then stage its files for the site.
@@ -172,7 +172,7 @@ Calibrated against real `run.jsonl` data from completed pipeline runs. Per ~80K-
 |---|---|---|
 | Drafting + editor passes + reader | ~$4 fixed + ~$2/chapter | Pre-run banner shows a band before each run starts |
 | Cover brief synthesis (Anthropic) | ~$0.01–0.02 | Claude reads the canon, writes a focused visual brief |
-| Cover image (OpenAI gpt-image-1.5) | ~$0.04–0.20 | One call, ~30 seconds |
+| Cover image (OpenAI gpt-image-2.6-sunburst) | ~$0.04–0.20 | One call, ~30 seconds |
 | Audiobook (OpenAI TTS, gpt-4o-mini-tts) | ~$0.05/1K chars | ~$20 for a 30-chapter novel |
 | Audiobook (ElevenLabs eleven_v3) | ~$0.30/1K chars | Higher quality; ~$120 for the same novel |
 
